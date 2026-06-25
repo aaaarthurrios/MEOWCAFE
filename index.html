@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meow Café | Conectando Cafés e Ronrons</title>
+    
+    <!-- Importação do Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-amber-50/60 text-stone-800 font-body antialiased">
+
+    <!-- NAV BAR -->
+    <header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-orange-100">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-title font-bold tracking-wide text-amber-700 flex items-center gap-2">
+                🐾 MEOW CAFÉ
+            </h1>
+            <nav class="hidden md:flex space-x-8 text-sm font-semibold tracking-wide text-stone-600">
+                <a href="#conceito" class="hover:text-amber-600 transition">O Conceito</a>
+                <a href="#gatinhos" class="hover:text-amber-600 transition">Nossos Gatos</a>
+                <a href="#cardapio" class="hover:text-amber-600 transition">Cardápio</a>
+                <a href="#reserva" class="hover:text-amber-600 transition">Reservas</a>
+            </nav>
+            <a href="#reserva" class="bg-amber-600 hover:bg-amber-700 text-white font-bold px-5 py-2 rounded-full text-sm tracking-wide transition shadow-md shadow-amber-600/10">
+                Reservar Horário
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (BANNER PRINCIPAL) -->
+    <section class="relative min-h-screen flex items-center justify-center pt-16 bg-stone-100 overflow-hidden">
+        <!-- Foto de Fundo do Banner -->
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1920" alt="Gatinho fofo deitado" class="absolute inset-0 w-full h-full object-cover opacity-20">
+        <div class="absolute inset-0 bg-gradient-to-b from-amber-50/50 to-amber-50/90"></div>
+        
+        <div class="relative max-w-4xl mx-auto text-center px-4 space-y-6 z-10">
+            <span class="text-amber-700 font-semibold tracking-widest uppercase text-xs bg-amber-100 px-3 py-1 rounded-full">
+                O Primeiro Cat Café da Região
+            </span>
+            <h2 class="text-4xl md:text-6xl font-title font-bold text-stone-900 tracking-tight leading-tight">
+                O café mais quente, o ronronar <span class="text-amber-600 block md:inline">mais doce</span>
+            </h2>
+            <p class="text-stone-600 text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed">
+                Um espaço aconchegante projetado para você saborear cafés especiais, doces artesanais e relaxar na companhia de gatinhos adoráveis que buscam carinho.
+            </p>
+            <div class="pt-4">
+                <a href="#reserva" class="inline-block bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 rounded-full text-md tracking-wide shadow-lg shadow-orange-500/20 transition transform hover:-translate-y-0.5">
+                    Agendar minha visita
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONCEITO / DIFERENCIAIS -->
+    <section id="conceito" class="py-24 max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-12 border-b border-orange-100">
+        <div class="space-y-3 text-center md:text-left">
+            <div class="w-14 h-14 rounded-2xl bg-amber-100 flex items-center justify-center text-2xl mx-auto md:mx-0 shadow-sm text-amber-700">☕</div>
+            <h3 class="text-xl font-title font-bold text-stone-900">Cafeteria Premium</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">Grãos selecionados de alta qualidade, métodos de extração variados e um cardápio temático delicioso de confeitaria.</p>
+        </div>
+        <div class="space-y-3 text-center md:text-left">
+            <div class="w-14 h-14 rounded-2xl bg-amber-100 flex items-center justify-center text-2xl mx-auto md:mx-0 shadow-sm text-amber-700">❤️</div>
+            <h3 class="text-xl font-title font-bold text-stone-900">Socialização & Adoção</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">Todos os nossos felinos são resgatados, vermifugados e vacinados. Se você se apaixonar, pode iniciar o processo de adoção responsável.</p>
+        </div>
+        <div class="space-y-3 text-center md:text-left">
+            <div class="w-14 h-14 rounded-2xl bg-amber-100 flex items-center justify-center text-2xl mx-auto md:mx-0 shadow-sm text-amber-700">✨</div>
+            <h3 class="text-xl font-title font-bold text-stone-900">Ambiente Controlado</h3>
+            <p class="text-stone-600 text-sm leading-relaxed">Área de preparo de alimentos totalmente isolada dos felinos por paredes de vidro, garantindo máxima higiene.</p>
+        </div>
+    </section>
+
+    <!-- GALERIA / GATINHOS -->
+    <section id="gatinhos" class="py-24 bg-white/50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <h2 class="text-3xl md:text-4xl font-title font-bold text-stone-900">Moradores da Semana</h2>
+                <p class="text-stone-600 text-sm">Conheça alguns dos gatinhos que estão ansiosos para receber sua visita e ganhar carinho.</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Gato 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-orange-100/60 shadow-sm transition duration-300 hover:shadow-md hover:border-amber-200 group">
+                    <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?q=80&w=600" alt="Gato Mingau" class="w-full h-72 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="p-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-amber-700 bg-amber-50 px-2 py-1 rounded">2 Anos • Dócil</span>
+                        <h3 class="text-xl font-title font-bold text-stone-900 mt-2 mb-1">Mingau</h3>
+                        <p class="text-stone-600 text-sm">O mestre dos ronrons. Adora dormir no colo de quem está saboreando um bom café.</p>
+                    </div>
+                </div>
+                <!-- Gato 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-orange-100/60 shadow-sm transition duration-300 hover:shadow-md hover:border-amber-200 group">
+                    <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?q=80&w=600" alt="Gato Paçoca" class="w-full h-72 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="p-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-amber-700 bg-amber-50 px-2 py-1 rounded">5 Meses • Brincalhão</span>
+                        <h3 class="text-xl font-title font-bold text-stone-900 mt-2 mb-1">Paçoca</h3>
+                        <p class="text-stone-600 text-sm">Energia pura! Especialista em caçar brinquedos de pena e interagir com os clientes.</p>
+                    </div>
+                </div>
+                <!-- Gato 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-orange-100/60 shadow-sm transition duration-300 hover:shadow-md hover:border-amber-200 group">
+                    <img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?q=80&w=600" alt="Gata Luna" class="w-full h-72 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="p-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-amber-700 bg-amber-50 px-2 py-1 rounded">1 Ano • Tímida</span>
+                        <h3 class="text-xl font-title font-bold text-stone-900 mt-2 mb-1">Luna</h3>
+                        <p class="text-stone-600 text-sm">Discreta e elegante. Prefere observar de cima das passarelas aéreas até ganhar confiança.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARDÁPIO / PRODUTOS -->
+    <section id="cardapio" class="py-24 bg-amber-100/30">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <h2 class="text-3xl md:text-4xl font-title font-bold text-stone-900">Menu Temático</h2>
+                <p class="text-stone-600 text-sm">Nossas delícias artesanais feitas com todo o carinho para acompanhar sua visita.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Produto 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-orange-100/60 shadow-sm transition duration-300 hover:shadow-md hover:border-amber-200 group">
+                    <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600" alt="Meow Latte Art" class="w-full h-72 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="p-6">
+                        <h3 class="text-lg font-title font-bold text-stone-900 mb-1">Meow Latte Art</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-4">Espresso premium com leite vaporizado e uma arte de gatinho impecável na espuma.</p>
+                        <span class="text-amber-700 font-bold font-title text-lg">R$ 14,90</span>
+                    </div>
+                </div>
+                <!-- Produto 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-orange-100/60 shadow-sm transition duration-300 hover:shadow-md hover:border-amber-200 group">
+                    <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=600" alt="Catcakes Artesanais" class="w-full h-72 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="p-6">
+                        <h3 class="text-lg font-title font-bold text-stone-900 mb-1">Catcakes Artesanais</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-4">Cupcakes fofinhos de baunilha ou chocolate recheados com doce de leite e formato de orelhinhas.</p>
+                        <span class="text-amber-700 font-bold font-title text-lg">R$ 12,00</span>
+                    </div>
+                </div>
+                <!-- Produto 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-orange-100/60 shadow-sm transition duration-300 hover:shadow-md hover:border-amber-200 group">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=600" alt="Donuts Felinos" class="w-full h-72 object-cover transition duration-500 group-hover:scale-105">
+                    <div class="p-6">
+                        <h3 class="text-lg font-title font-bold text-stone-900 mb-1">Donuts Felinos</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-4">Rosquinhas americanas com cobertura de chocolate colorido feitas artesanalmente uma a uma.</p>
+                        <span class="text-amber-700 font-bold font-title text-lg">R$ 10,50</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULÁRIO DE RESERVA -->
+    <section id="reserva" class="py-24 max-w-4xl mx-auto px-4">
+        <div class="bg-white border border-orange-100 rounded-3xl p-8 md:p-12 shadow-xl relative overflow-hidden">
+            <div class="text-center max-w-xl mx-auto mb-10 space-y-3">
+                <h2 class="text-3xl font-title font-bold text-stone-900">Agende sua Terapia Felina</h2>
+                <p class="text-stone-600 text-sm">Trabalhamos com capacidade reduzida por hora para garantir o conforto dos animais.</p>
+            </div>
+
+            <form class="space-y-6 relative z-10">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold tracking-wide text-stone-500 uppercase mb-2">Seu Nome</label>
+                        <input type="text" placeholder="Ex: Arthur Rios" class="w-full bg-amber-50/40 border border-orange-100 rounded-xl px-4 py-3.5 text-sm text-stone-800 focus:outline-none focus:border-amber-500 focus:bg-white transition">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold tracking-wide text-stone-500 uppercase mb-2">WhatsApp</label>
+                        <input type="tel" placeholder="(11) 99999-9999" class="w-full bg-amber-50/40 border border-orange-100 rounded-xl px-4 py-3.5 text-sm text-stone-800 focus:outline-none focus:border-amber-500 focus:bg-white transition">
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold tracking-wide text-stone-500 uppercase mb-2">Data Desejada</label>
+                        <input type="date" class="w-full bg-amber-50/40 border border-orange-100 rounded-xl px-4 py-3.5 text-sm text-stone-800 focus:outline-none focus:border-amber-500 focus:bg-white transition">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold tracking-wide text-stone-500 uppercase mb-2">Quantidade de Pessoas</label>
+                        <select class="w-full bg-amber-50/40 border border-orange-100 rounded-xl px-4 py-3.5 text-sm text-stone-800 focus:outline-none focus:border-amber-500 focus:bg-white transition">
+                            <option>1 pessoa</option>
+                            <option>2 pessoas</option>
+                            <option>3 pessoas</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 rounded-xl uppercase tracking-wider text-sm shadow-md transition">
+                    Verificar Disponibilidade
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-stone-400 py-12 text-xs tracking-wide">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left space-y-1">
+                <p class="text-amber-500 font-bold text-lg font-title">🐾 MEOW CAFÉ</p>
+                <p>&copy; 2026 Todos os direitos reservados.</p>
+            </div>
+            <p class="text-stone-500">São Paulo - SP | Atendimento com hora marcada.</p>
+        </div>
+    </footer>
+
+    <!-- JS Externo -->
+    <script src="js/script.js"></script>
+</body>
+</html>
